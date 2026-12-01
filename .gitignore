@@ -1,0 +1,61 @@
+# Secrets and local credentials (only a reviewed placeholder example is allowed)
+.env*
+*.env
+*.env.*
+!.env.example
+.netrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Virtual environments and local uv installations
+.venv*/
+venv/
+env/
+ENV/
+.uv-bootstrap/
+.uv-python/
+.uv-cache/
+
+# Generated reports and logs; publish reviewed examples separately if approved
+reports/
+/evaluation_report.json
+*.log
+logs/
+
+# Python caches, test output, and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+
+# macOS and editor files
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# Local legacy clients and backups; the supported entry point is deepseek_client_safe.py
+/deepseek_client.py
+/deepseek_client_ready.py
+/*_backup*.py
+/deepseek_client_safe.py *.py
